@@ -1,8 +1,7 @@
-Advanced Rails @ IronHack by Julia (aka @yukideluxe)
-====================================================
-
 More CatBook!
 =============
+Advanced Rails @ IronHack
+
 New functionalities that we can add to our CatBook
 
 EASY
